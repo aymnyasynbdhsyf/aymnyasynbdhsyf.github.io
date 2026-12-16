@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>أيمن ياسين — نسخة احتياطية من شغلنا</title>
+<style>
+  :root{--ink:#14181d;--muted:#5b6672;--line:#e3e8ee;--accent:#0b6b4f;--soft:#f5f8f6;--gold:#a8792a}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans Arabic","Noto Naskh Arabic",Tahoma,"Segoe UI",sans-serif;line-height:1.85;font-size:16px}
+  .wrap{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+  header.top{border-bottom:3px solid var(--accent);padding-bottom:18px;margin-bottom:26px}
+  h1{font-size:28px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:15px;margin:0}
+  .btns{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-size:14px}
+  .btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14.5px;color:#2c343d}
+  h2{font-size:21px;margin:36px 0 10px;padding-right:12px;border-right:5px solid var(--accent)}
+  h3{font-size:17px;margin:22px 0 6px;color:var(--accent)}
+  p{margin:8px 0}
+  ul{margin:8px 0;padding-right:22px}
+  li{margin:4px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}
+  th{background:var(--soft);font-weight:600}
+  td a{color:var(--accent)}
+  .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:20px;background:#eef4f1;color:var(--accent);border:1px solid #d5e4dd}
+  .tag.off{background:#fdf3e6;color:var(--gold);border-color:#f0dfc2}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14.5px}
+  .card b{display:block;margin-bottom:2px}
+  footer{margin-top:44px;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:13.5px}
+  @media (max-width:620px){.grid{grid-template-columns:1fr}}
+  @page{margin:13mm 12mm}
+  @media print{
+    .btns{display:none}
+    body{font-size:11.4pt;line-height:1.62}
+    .wrap{max-width:none;padding:0}
+    h2{page-break-after:avoid}
+    table,.card,.note{page-break-inside:avoid}
+    a{color:#0b6b4f;text-decoration:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>أيمن ياسين — نسخة احتياطية من شغلنا</h1>
+  <p class="sub">كل اللي بنيناه مع بعض في مكان واحد: الشبكات، التطبيقات، البطارية، الاستضافة، والمشاريع المفتوحة. جُمعت بتاريخ 16 ديسمبر 2026.</p>
+  <div class="btns">
+    <a class="btn" href="ayman-backup.pdf">تحميل نسخة PDF</a>
+    <a class="btn ghost" href="./">صفحة التطبيقات</a>
+  </div>
+</header>
+
+<div class="note">
+  <b>اقرأ هذا أولاً:</b> هذا الملف ملخص جمعته من محادثاتنا ومن الشغل اللي بنيناه سوا، مو تصدير بيانات رسمي من حسابك.
+  لو احتجت تصدير رسمي كامل لبيانات حسابك، تراسل <b>privacy@instinct.com</b>.
+  وأهم نقطة: التطبيقات والموقع محفوظين على <b>حسابك أنت في GitHub</b>، يعني ملكك وتبقى موجودة مهما صار في حساب Instinct.
+</div>
+
+<h2>١. شبكات الواي فاي والكروت</h2>
+<p>أنت تشغّل شبكات مايكروتك (MikroTik) وتوزّع كروت مسبقة الدفع على الزبائن، وتبي تديرها وتبيع كروتها بنفسك بدل ما تدفع لمبرمج.</p>
+<ul>
+  <li><b>أسماء شبكاتك:</b> شبكة الطير المهاجر، فضاء نت، الرعد نت، رياح القنطنية.</li>
+  <li><b>صفحة تسجيل الدخول «شبكة أيمن»:</b> صفحة هوت سبوت عربية فيها دخول وحالة وخروج، ورقم الكرت، والـIP، والـMAC، والكوتا، والوقت، والمستهلك. بُنيت وأُرسلت لك، لكن ما جُرّبت على راوترك.</li>
+  <li><b>فحص العدّاد:</b> قارنّا حجم ملف تنزيل معروف مع عدّاد الجوال وعدّاد الكرت. في اختبار 4 ديسمبر كان الفرق حوالي <b>1%</b> فقط، يعني عدّاد الشبكة كان سليم في ذلك اليوم.</li>
+  <li><b>طريقة بيعك:</b> الكرت = جهاز واحد، مثال: 800 ميجا بـ200 ريال.</li>
+  <li><b>سبب حجب التطبيقات:</b> باقة البيانات عندك «تستحب مثل الماء»، فصار شغلك كله على مبدأ: كل التطبيقات محجوبة إلا اللي تستثنيها أنت.</li>
+</ul>
+<h3>التطبيقات المرتبطة بهذا الشغل</h3>
+<ul>
+  <li><b>ضابط أيمن</b> — تحديد سرعة كل جهاز متصل. يشتغل على هوت سبوت الجوال، لكنه ما يشوف أجهزة راوتر المايكروتك.</li>
+  <li><b>سوق الكروت</b> — بيع كروت شبكاتك للزبائن، بشعار لكل شبكة وشاشة إدارة وشاشة زبون. <span class="tag off">قيد البناء</span></li>
+  <li><b>تحكم MikroTik</b> — إدارة شبكة المايكروتك من الجوال. <span class="tag off">قيد البناء</span></li>
+</ul>
+
+<h2>٢. التطبيقات الجاهزة للتحميل (١٠)</h2>
+<p>كل رابط هنا متأكد منه بتنزيل حقيقي: استجابة 200 ومقاس مطابق. التطبيقات موقّعة وتُثبَّت من خارج المتجر، فالجوال يعطيك تنبيهاً وافق عليه.</p>
+<table>
+  <tr><th>التطبيق</th><th>النسخة</th><th>الحجم</th><th>الرابط</th></tr>
+  <tr><td>ذكي أيمن — مساعد ذكي بالعربي، تحط مفتاحك أنت</td><td>3.03</td><td>434 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/zaki-app/1-Zaki.apk">تحميل</a></td></tr>
+  <tr><td>مدير التشغيل (نطاق) — مدير نظام كامل</td><td>3.37</td><td>949 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/nitaq/nitaq-3.37.apk">تحميل</a></td></tr>
+  <tr><td>خزانة — مستكشف ملفات عربي</td><td>1.2.9</td><td>141 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/khozana/khozana-1.2.9.apk">تحميل</a></td></tr>
+  <tr><td>توأم — ناسخ التطبيقات (نسخة ثانية معزولة)</td><td>2.6</td><td>130 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/tawam/tawam-2.6.apk">تحميل</a></td></tr>
+  <tr><td>استوديو أيمن — أدوات فيديو وأفاتار</td><td>1.6</td><td>64 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/studio-app/AymanStudio-v1.6.apk">تحميل</a></td></tr>
+  <tr><td>لمّة — مراسلة بسيطة وسريعة</td><td>0.7.0</td><td>28 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/lamma-0.7.0.apk">تحميل</a></td></tr>
+  <tr><td>مدير المساحات — مساحة التخزين وتنظيف الملفات</td><td>1.0</td><td>62 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/space-manager/1-spacemanager-1.0-d92e0498.apk">تحميل</a></td></tr>
+  <tr><td>عين القناة — قناة الواي فاي والنطاق والسرعة</td><td>1.0</td><td>53 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/ayn-alqanat-1.0.apk">تحميل</a></td></tr>
+  <tr><td>مختبر الروت — تنفيذ أمر su ومشاهدة المخرجات</td><td>1.0</td><td>41 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/rootlab-1.0.apk">تحميل</a></td></tr>
+  <tr><td>وسيط — خدمة صلاحيات لتطبيقاتي (تحتاج روت)</td><td>4.0</td><td>65 KB</td><td><a href="https://aymnyasynbdhsyf.github.io/waseet-4.0.apk">تحميل</a></td></tr>
+</table>
+
+<h2>٣. التطبيقات قيد البناء (١٩)</h2>
+<p>اشتغلنا عليها فعلاً، لكن ملف التحميل ما بقى عندنا (ضاع مع الفورمات وانتهاء جلسات البناء). أي واحد منها تبي، يُبنى من جديد.</p>
+<div class="grid">
+  <div class="card"><b>حد السرعة</b>تحديد سرعة التحميل والرفع بالروت أو Shizuku</div>
+  <div class="card"><b>سرعة أيمن</b>حدود سرعة لكل تطبيق على حدة</div>
+  <div class="card"><b>حارس</b>جدار حماية لكل تطبيق، يشمل تطبيقات النظام</div>
+  <div class="card"><b>كبح</b>متابعة وتقييد استهلاك البطارية</div>
+  <div class="card"><b>رفق</b>ترتيب التطبيقات حسب استهلاك البطارية</div>
+  <div class="card"><b>عدسة</b>كاميرا احترافية بخيارات روت و Shizuku</div>
+  <div class="card"><b>ضابط أيمن</b>تحديد سرعة كل جهاز متصل بالشبكة</div>
+  <div class="card"><b>فاحص سرعة الإنترنت</b>قياس سرعة حقيقي يطابق عدّاد الجوال</div>
+  <div class="card"><b>اختيار الجوال</b>ترشيح جوال حسب الميزانية والاستخدام</div>
+  <div class="card"><b>ركن أيمن</b>حاسبة عملات ومقارنة جوالات وأدلة عربية</div>
+  <div class="card"><b>سوق الكروت</b>بيع كروت شبكاتك للزبائن</div>
+  <div class="card"><b>رهيب</b>نقل ملفات بين الأجهزة بدون إنترنت</div>
+  <div class="card"><b>مشاهد</b>مشاهدة فيديوهات الأجهزة على نفس الشبكة</div>
+  <div class="card"><b>لمحة</b>مشاهدة يوتيوب وتيك توك داخل التطبيق</div>
+  <div class="card"><b>ومضة</b>موجز المقاطع القصيرة</div>
+  <div class="card"><b>نبع</b>متصفح وتنزيل عام</div>
+  <div class="card"><b>علوه</b>ماسنجر شامل بمحفظة وألعاب (متوقف)</div>
+  <div class="card"><b>ماسح الشبكة</b>فحص أجهزة الشبكة والراوتر</div>
+  <div class="card"><b>تحكم MikroTik</b>إدارة شبكة المايكروتك من الجوال</div>
+</div>
+
+<h2>٤. البطارية والطاقة الشمسية</h2>
+<p>بطاريتك <b>LiFePO4، ١٢.٨ فولت، ١٠٠ أمبير/ساعة</b> — حوالي ١.٢٨ كيلوواط/ساعة، منها حوالي ١ كيلوواط قابل للاستخدام عند تفريغ ٨٠٪. الضمان: استبدال سنتين. سعرها في السوق بتعز حوالي ٧٥٠ ريال سعودي مقابل حوالي ٥٠٠ للجل ١٠٠ أمبير.</p>
+<h3>قراءات الـBMS (١٤ ديسمبر)</h3>
+<table>
+  <tr><th>القراءة</th><th>القيمة</th><th>الحكم</th></tr>
+  <tr><td>نسبة الشحن والجهد</td><td>٩٠٪ · ١٣.٢٨ فولت</td><td>سليم</td></tr>
+  <tr><td>جهد الخلايا</td><td>٣.٣١٦ فولت متوسط · فرق ٠.٠٠٢</td><td>توازن ممتاز (المدى الطبيعي من ٠ إلى ٠.٠٢٠)</td></tr>
+  <tr><td>حرارة البوردة</td><td>٢٤.٥°</td><td>بارد (الطبيعي تحت ٤٥°)</td></tr>
+  <tr><td>الدورات</td><td>١</td><td>جديدة</td></tr>
+  <tr><td>السعة المحسوبة</td><td>١٠٣ أمبير</td><td>مطابقة للمكتوب أو أكثر</td></tr>
+</table>
+<h3>اختبار السحب</h3>
+<ul>
+  <li>من الساعة ٦:٠٨ حتى الساعة ٩:٠٨ (٣ ساعات): نزلت من ٩٨٪ إلى ٩٠٪، يعني ٢.٦٧ أمبير/ساعة — مطابق للي على الشاشة (٢.٧٥A).</li>
+  <li>من الساعة ٧:٣٢ حتى الساعة ٩:١٤: من ٩٥٪ إلى ٩٠٪ على سحب ٢.٧٥ أمبير.</li>
+  <li><b>النتيجة:</b> البطارية سليمة والنظام صحي. الثلاجة على البطارية لحالها تكفي حوالي ٣٠ ساعة، والبطارية كاملة تعطيك حوالي ٣٤ ساعة تشغيل متواصل.</li>
+</ul>
+<h3>القواعد اللي اتفقنا عليها</h3>
+<ul>
+  <li><b>الشحن:</b> لا يزيد عن ١٤.٤ فولت. <b>السحب:</b> لا ينزل تحت ١٢.٠ فولت.</li>
+  <li><b>حد الحمل:</b> ٥٠ أمبير مريح (٦٤٠ واط)، ومن ٦٠ إلى ٧٠ لثواني فقط، وعند ٩٠ الأمبير البوردة تقطع حماية.</li>
+  <li><b>التوصيل:</b> نظامك ١٢ فولت ← توصيل متوازي (موجب مع موجب، سالب مع سالب) عشان تبقى السعة ١٠٠ لكل بطارية.</li>
+  <li><b>المنظم MASS-30P:</b> نوع البطارية لازم يكون <b>LIFE</b>، بدون موازنة (equalize). ويُرَكّب عمودي على الحائط، في الظل، بعيد عن فتحة غازات البطارية، وسلكه قصير وسميك.</li>
+  <li><b>الشمسية ٣٠٠ واط:</b> تعطي من ١٢ إلى ١٥ أمبير في الشمس القوية، يعني ساعة شمس تقريباً تعوّض ٣ ساعات سحب.</li>
+  <li><b>فرق الخلايا:</b> من ٠ إلى ٠.٠٢٠ ممتاز · من ٠.٠٢٠ إلى ٠.٠٥٠ راقبه · من ٠.٠٥٠ إلى ٠.١٠٠ يحتاج موازنة · فوق ٠.١٠٠ خطر.</li>
+</ul>
+<p><b>المتبقي:</b> اختبار السعة الكامل — تشغّل التلفزيون (٢٥ واط) لحاله من ١٠٠٪ وتوقّت كم يصمد. التقدير: حوالي ٤١ ساعة حتى ٢٠٪، وحوالي ٥١ ساعة حتى القطع.</p>
+
+<h2>٥. الاستضافة على GitHub Pages</h2>
+<p>موقعك على حسابك <b>aymnyasynbdhsyf</b>، مجاني وبدون إعلانات، ومخفي عن محركات البحث (noindex) عشان يبقى لك.</p>
+<ul>
+  <li><b>الصفحة الرئيسية:</b> <a href="https://aymnyasynbdhsyf.github.io/">aymnyasynbdhsyf.github.io</a> — كل التطبيقات في مكان واحد.</li>
+  <li><b>كتالوج الجوالات:</b> <a href="https://aymnyasynbdhsyf.github.io/phone-list/">/phone-list/</a> — يغذّي تطبيق اختيار الجوال.</li>
+  <li><b>صفحة ذكي أيمن:</b> <a href="https://aymnyasynbdhsyf.github.io/zaki-app/">/zaki-app/</a> — التحميل والتحديث.</li>
+  <li><b>المستودعات:</b> aymnyasynbdhsyf.github.io، khozana، nitaq، tawam، studio-app، space-manager، zaki-app، phone-list.</li>
+  <li><b>قاعدة الاسم:</b> كل موقع أو تطبيق يظهر فيه «أيمن ياسين» فقط — بدون الاسم الكامل وبدون البريد.</li>
+</ul>
+
+<h2>٦. المشاريع المفتوحة</h2>
+<table>
+  <tr><th>المشروع</th><th>الحالة</th><th>الخطوة الجاية</th></tr>
+  <tr><td>مدير التشغيل (نطاق)</td><td>v3.37 شغّال</td><td>تثبيت التجريبي أولاً، بعدها التحضير للنشر على Google Play (ملف AAB، مفتاح توقيع، سياسة خصوصية، تبرير الصلاحيات)</td></tr>
+  <tr><td>لمّة</td><td>v0.7.1</td><td>المكالمات والإشعارات ما جُرّبت على جوال حقيقي</td></tr>
+  <tr><td>علوه</td><td>متوقف</td><td>المتاجر ولوحة الإدارة والألعاب ما اكتملت</td></tr>
+  <tr><td>اختيار الجوال</td><td>قيد البناء</td><td>تحديث أسعار السوق تلقائياً</td></tr>
+  <tr><td>البطارية</td><td>نظام شغّال</td><td>اختبار السعة الكامل</td></tr>
+  <tr><td>الإنفينكس</td><td>معطّل (Red State)</td><td>يحتاج ورشة بأداة فلاش تدعم Helio G200</td></tr>
+  <tr><td>تطبيقات قيد البناء</td><td>١٩ تطبيق</td><td>إعادة بناء أي واحد تطلبه</td></tr>
+</table>
+
+<h2>٧. الأجهزة</h2>
+<ul>
+  <li><b>الجوال الحالي:</b> LT Mobile LT_9701، أندرويد ١٢، معالج Helio G99، رام حوالي ٧.٨ جيجا، مروّت بـKernelSU ومعاه Shizuku. التحديد: الرفع يشتغل، التنزيل يشتغل تقريبياً فقط لأن الكيرنل يرفض الطرق الدقيقة.</li>
+  <li><b>الإنفينكس Hot 60 Pro+ (X6886):</b> معطّل بعد موديول روت غير مدعوم — شاشة Red State وحلقة إعادة تشغيل.</li>
+</ul>
+
+<h3>ملاحظة عن التحديثات</h3>
+<p>كل نسخة تُبنى بمفتاح توقيع جديد، والمفاتيح القديمة ما بقيت عندنا. يعني التحديث فوق نسخة مثبّتة قد يحتاج تحذف القديم وتثبّت الجديد. بياناتك داخل التطبيقات ما تتأثر بملفات الـAPK نفسها.</p>
+
+<footer>
+  أيمن ياسين · ١٦ ديسمبر ٢٠٢٦ · هذا الملف محفوظ على حسابك في GitHub، ومنسوخ PDF على نفس الصفحة.
+</footer>
+</div>
+</body>
+</html>
